@@ -1,1 +1,33 @@
+biblioteca-escolar/
+├── 📄 README.md           # Documentação completa
+├── 📄 requirements.txt    # Dependências Python
+├── 📄 run.py             # Script de inicialização
+├── 📄 app.py             # Aplicação Flask principal
+├── 📄 config.py          # Configurações avançadas
+├── 📁 models/            # 4 modelos de dados completos
+├── 📁 routes/            # Rotas organizadas por módulo
+├── 📁 templates/         # Templates HTML responsivos  
+├── 📁 static/            # CSS e JS profissionais
+├── 📁 database/          # Scripts de inicialização
+├── 📄 Dockerfile        # Containerização
+├── 📄 docker-compose.yml # Ambiente completo
+└── 📄 .gitignore        # Configuração Git
+
+# Clone o repositório
+git clone [seu-repositorio]
+cd biblioteca-escolar
+
+# Instalar dependências
+pip install -r requirements.txt
+
+# Inicializar banco de dados
+python database/init_db.py
+
+# Executar aplicação
+python run.py
+
+# Executar com Docker Compose
+docker-compose up -d
+
+# Acessar: http://localhost:5000
 
